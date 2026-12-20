@@ -1,6 +1,7 @@
 // Copyright (c) NEXUS
 // Licensed under the MIT License.
 
+using Microsoft.Extensions.Logging;
 using Nexus.Cloud.Remote;
 using System.Collections.ObjectModel;
 using System.IO;
@@ -70,7 +71,7 @@ namespace Files.App.Services.Remote
 		public async Task<IRemoteFileSystem> ConnectAsync(RemoteConnection connection, RemoteTrustPrompt trustPrompt, CancellationToken cancellationToken)
 		{
 			var password = GetPassword(connection.Id);
-			var fileSystem = RemoteFileSystemFactory.Create(connection, password, trustPrompt);
+			var fileSystem = RemoteFileSystemFactory.Create(connection, password, trustPrompt, message => App.Logger.LogInformation("FTP {Message}", message));
 			try
 			{
 				await Task.Run(() => fileSystem.ConnectAsync(cancellationToken), cancellationToken);

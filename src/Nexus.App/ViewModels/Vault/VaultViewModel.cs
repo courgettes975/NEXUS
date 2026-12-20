@@ -164,7 +164,12 @@ namespace Files.App.ViewModels.Vault
 			StatusText = Strings.VaultUnlocking.GetLocalizedResource();
 			try
 			{
+				// A new vault needs an empty folder: inside a folder that already has files, create it in a subfolder
+				if (create && Directory.Exists(folder) && Directory.EnumerateFileSystemEntries(folder).Any())
+					folder = UniquePath(Path.Combine(folder, Strings.VaultNewFolderName.GetLocalizedResource()));
+
 				_vault = await Task.Run(() => create ? EncryptedVault.Create(folder, password) : EncryptedVault.Open(folder, password));
+				VaultFolder = folder;
 				AppStorage.LocalSettings[LastFolderKey] = folder;
 				IsUnlocked = true;
 				CleanTempFolders();
@@ -424,7 +429,7 @@ namespace Files.App.ViewModels.Vault
 
 		private static string UniquePath(string path)
 		{
-			if (!File.Exists(path))
+			if (!File.Exists(path) && !Directory.Exists(path))
 				return path;
 
 			var folder = Path.GetDirectoryName(path)!;
@@ -433,7 +438,7 @@ namespace Files.App.ViewModels.Vault
 			for (var i = 2; ; i++)
 			{
 				var candidate = Path.Combine(folder, $"{name} ({i}){extension}");
-				if (!File.Exists(candidate))
+				if (!File.Exists(candidate) && !Directory.Exists(candidate))
 					return candidate;
 			}
 		}

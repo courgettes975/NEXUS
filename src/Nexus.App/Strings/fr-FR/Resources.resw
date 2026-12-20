@@ -5953,6 +5953,9 @@
   <data name="VaultPasswordEmpty" xml:space="preserve">
     <value>Saisissez un mot de passe.</value>
   </data>
+  <data name="VaultNewFolderName" xml:space="preserve">
+    <value>Coffre NEXUS</value>
+  </data>
   <data name="VaultPasswordMismatch" xml:space="preserve">
     <value>Les deux mots de passe sont différents.</value>
   </data>
