@@ -287,6 +287,36 @@ namespace Files.App.Services.Settings
 			set => Set(value);
 		}
 
+		public List<string>? NexusContextMenuOrder
+		{
+			get => Get<List<string>>(null);
+			set => Set(value);
+		}
+
+		public List<string>? NexusContextMenuHidden
+		{
+			get => Get<List<string>>(null);
+			set => Set(value);
+		}
+
+		public bool NexusCompactContextMenu
+		{
+			get => Get(false);
+			set => Set(value);
+		}
+
+		public int SmartTrashMaxAgeDays
+		{
+			get => Get(0);
+			set => Set(value);
+		}
+
+		public int SmartTrashMaxSizeGB
+		{
+			get => Get(0);
+			set => Set(value);
+		}
+
 		public bool ShowOpenInNewTab
 		{
 			get => Get(true);

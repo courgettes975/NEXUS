@@ -107,6 +107,8 @@ namespace Files.App.Data.Factories
 
 			bool isDriveRoot = itemViewModel?.CurrentFolder is not null && (itemViewModel.CurrentFolder.ItemPath == Path.GetPathRoot(itemViewModel.CurrentFolder.ItemPath));
 
+			var nexusContext = new NexusMenuContext(itemsSelected, selectedItems, areAllItemsFolders, canDecompress);
+
 			return new List<ContextMenuFlyoutItemViewModel>()
 			{
 				new ContextMenuFlyoutItemViewModelBuilder(Commands.CloseActivePane)
@@ -399,10 +401,6 @@ namespace Files.App.Data.Factories
 						&& itemsSelected
 						&&!currentInstanceViewModel.IsPageTypeRecycleBin,
 				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.CreateFolderWithSelection)
-				{
-					IsVisible = UserSettingsService.GeneralSettingsService.ShowCreateFolderWithSelection && itemsSelected
-				}.Build(),
 				new ContextMenuFlyoutItemViewModelBuilder(Commands.CreateShortcut)
 				{
 					IsVisible = UserSettingsService.GeneralSettingsService.ShowCreateShortcut
@@ -420,106 +418,14 @@ namespace Files.App.Data.Factories
 					IsPrimary = true,
 					IsVisible = itemsSelected
 				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenBulkRename)
-				{
-					IsVisible = itemsSelected,
-				}.Build(),
 				new ContextMenuFlyoutItemViewModelBuilder(Commands.ShareItem)
 				{
 					IsPrimary = true,
 				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.SendToLanPeer)
+				new ContextMenuFlyoutItemViewModel()
 				{
-					IsVisible = itemsSelected && Commands.SendToLanPeer.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenLanNetwork)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.SendToRemote)
-				{
-					IsVisible = itemsSelected && Commands.SendToRemote.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenRemoteConnections)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenDashboard)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenInstantSearch)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.SaveFileVersion)
-				{
-					IsVisible = itemsSelected && Commands.SaveFileVersion.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenHistory)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenDiskSpace)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenAutomation)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenIntegratedTerminal)
-				{
-					IsVisible = !itemsSelected || (selectedItems.Count == 1 && areAllItemsFolders),
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.ShareFolderOnLan)
-				{
-					IsVisible = itemsSelected && Commands.ShareFolderOnLan.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenSharedFolders)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.AddToVault)
-				{
-					IsVisible = itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenVault)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.CompareItems)
-				{
-					IsVisible = itemsSelected && Commands.CompareItems.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.SyncFolders)
-				{
-					IsVisible = Commands.SyncFolders.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.BackupFolder)
-				{
-					IsVisible = Commands.BackupFolder.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.FileVersions)
-				{
-					IsVisible = itemsSelected && Commands.FileVersions.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.EditNote)
-				{
-					IsVisible = itemsSelected && Commands.EditNote.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.OpenTagsNotes)
-				{
-					IsVisible = !itemsSelected,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.ImageTools)
-				{
-					IsVisible = itemsSelected && Commands.ImageTools.IsExecutable,
-				}.Build(),
-				new ContextMenuFlyoutItemViewModelBuilder(Commands.SecureDelete)
-				{
-					IsVisible = itemsSelected && Commands.SecureDelete.IsExecutable,
-				}.Build(),
+					ID = NexusContextMenu.PlaceholderId,
+				},
 				new ContextMenuFlyoutItemViewModelBuilder(ModifiableCommands.DeleteItem)
 				{
 					IsVisible = itemsSelected,
@@ -665,7 +571,7 @@ namespace Files.App.Data.Factories
 					ShowInSearchPage = true,
 					IsEnabled = false
 				},
-			}.Where(x => x.ShowItem).ToList();
+			}.SelectMany(x => x.ID == NexusContextMenu.PlaceholderId ? NexusContextMenu.Build(nexusContext) : new[] { x }).Where(x => x.ShowItem).ToList();
 		}
 
 		public static List<ContextMenuFlyoutItemViewModel> GetNewItemItems(BaseLayoutViewModel commandsViewModel, bool canCreateFileInPage)

@@ -220,6 +220,21 @@ namespace Files.App.Data.Contracts
 		/// </summary>
 		bool ShowPinToStart { get; set; }
 
+		/// <summary>Order of the NEXUS items of the right click, by id.</summary>
+		List<string>? NexusContextMenuOrder { get; set; }
+
+		/// <summary>NEXUS items hidden from the right click, by id.</summary>
+		List<string>? NexusContextMenuHidden { get; set; }
+
+		/// <summary>Puts every NEXUS item of the right click in one NEXUS sub-menu.</summary>
+		bool NexusCompactContextMenu { get; set; }
+
+		/// <summary>Recycle bin items older than this are purged automatically, or 0.</summary>
+		int SmartTrashMaxAgeDays { get; set; }
+
+		/// <summary>Oldest recycle bin items are purged above this size, or 0.</summary>
+		int SmartTrashMaxSizeGB { get; set; }
+
 		/// <summary>
 		/// Gets or sets a value indicating whether or not to show the option to open folders in a new tab.
 		/// </summary>

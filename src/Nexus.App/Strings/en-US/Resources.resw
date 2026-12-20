@@ -6445,4 +6445,499 @@
   <data name="CadEntities" xml:space="preserve">
     <value>IFC entities</value>
   </data>
+  <data name="NexusContextMenuItems" xml:space="preserve">
+    <value>NEXUS items of the right click</value>
+  </data>
+  <data name="NexusContextMenuItemsDescription" xml:space="preserve">
+    <value>Tick the items to show, drag them or use the arrows to change their order</value>
+  </data>
+  <data name="NexusCompactContextMenu" xml:space="preserve">
+    <value>Compact menu</value>
+  </data>
+  <data name="NexusCompactContextMenuDescription" xml:space="preserve">
+    <value>Groups every NEXUS item in a single NEXUS sub-menu</value>
+  </data>
+  <data name="NexusContextMenuReset" xml:space="preserve">
+    <value>Restore the default menu</value>
+  </data>
+  <data name="NexusMoveUp" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="NexusMoveDown" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="CopyPathAs" xml:space="preserve">
+    <value>Copy path as</value>
+  </data>
+  <data name="CopyPathWindows" xml:space="preserve">
+    <value>Windows path</value>
+  </data>
+  <data name="CopyPathQuoted" xml:space="preserve">
+    <value>Path in quotes</value>
+  </data>
+  <data name="CopyPathUnc" xml:space="preserve">
+    <value>Network path (UNC)</value>
+  </data>
+  <data name="CopyPathWsl" xml:space="preserve">
+    <value>WSL path (/mnt/c)</value>
+  </data>
+  <data name="CopyPathUnix" xml:space="preserve">
+    <value>Path with slashes</value>
+  </data>
+  <data name="CopyPathUrl" xml:space="preserve">
+    <value>File URL (file:///)</value>
+  </data>
+  <data name="CopyPathAsDescription" xml:space="preserve">
+    <value>Copy the path of the selected items in another form</value>
+  </data>
+  <data name="OpenTerminalHere" xml:space="preserve">
+    <value>Open a terminal here</value>
+  </data>
+  <data name="OpenTerminalHereDescription" xml:space="preserve">
+    <value>Open PowerShell, cmd or WSL in this folder</value>
+  </data>
+  <data name="TerminalAsAdmin" xml:space="preserve">
+    <value>{0} (administrator)</value>
+  </data>
+  <data name="DuplicateWithSuffix" xml:space="preserve">
+    <value>Duplicate with suffix</value>
+  </data>
+  <data name="DuplicateWithSuffixDescription" xml:space="preserve">
+    <value>Make a copy next to the item with a suffix</value>
+  </data>
+  <data name="DuplicateCopy" xml:space="preserve">
+    <value>name - copy</value>
+  </data>
+  <data name="DuplicateCopyWord" xml:space="preserve">
+    <value>copy</value>
+  </data>
+  <data name="DuplicateVersion" xml:space="preserve">
+    <value>name_v2</value>
+  </data>
+  <data name="DuplicateDate" xml:space="preserve">
+    <value>name_date</value>
+  </data>
+  <data name="ConvertTo" xml:space="preserve">
+    <value>Convert to</value>
+  </data>
+  <data name="ConvertToDescription" xml:space="preserve">
+    <value>Convert images, PDF, audio and video files to another format</value>
+  </data>
+  <data name="Workspaces" xml:space="preserve">
+    <value>Workspaces</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Favorites</value>
+  </data>
+  <data name="ShareLinkPagePasswordTitle" xml:space="preserve">
+    <value>Protected file</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="ShareLinkPageWrongPassword" xml:space="preserve">
+    <value>Wrong password.</value>
+  </data>
+  <data name="ShareLinkPageNotFound" xml:space="preserve">
+    <value>This link does not exist.</value>
+  </data>
+  <data name="ShareLinkPageExpired" xml:space="preserve">
+    <value>This link has expired.</value>
+  </data>
+  <data name="ShareLinkPageTooManyAttempts" xml:space="preserve">
+    <value>Too many attempts, try again in a minute.</value>
+  </data>
+  <data name="ShareLinkExpired" xml:space="preserve">
+    <value>Expired</value>
+  </data>
+  <data name="ShareLinkExpiresOn" xml:space="preserve">
+    <value>Expires {0}</value>
+  </data>
+  <data name="ShareLinks" xml:space="preserve">
+    <value>Share links</value>
+  </data>
+  <data name="ShareLinkDownloaded" xml:space="preserve">
+    <value>{0} was downloaded from another computer</value>
+  </data>
+  <data name="SmartTrash" xml:space="preserve">
+    <value>Smart recycle bin</value>
+  </data>
+  <data name="SmartTrashDescription" xml:space="preserve">
+    <value>Search deleted items, restore them by date and purge the recycle bin automatically</value>
+  </data>
+  <data name="SmartTrashSearch" xml:space="preserve">
+    <value>Search deleted items</value>
+  </data>
+  <data name="SmartTrashFrom" xml:space="preserve">
+    <value>Deleted from</value>
+  </data>
+  <data name="SmartTrashTo" xml:space="preserve">
+    <value>Deleted until</value>
+  </data>
+  <data name="SmartTrashCount" xml:space="preserve">
+    <value>{0} items, {1}</value>
+  </data>
+  <data name="SmartTrashRestoreSelected" xml:space="preserve">
+    <value>Restore selected</value>
+  </data>
+  <data name="SmartTrashPurgeSelected" xml:space="preserve">
+    <value>Delete selected for good</value>
+  </data>
+  <data name="SmartTrashPurgeConfirm" xml:space="preserve">
+    <value>Delete {0} items for good? This cannot be undone.</value>
+  </data>
+  <data name="SmartTrashAutoPurge" xml:space="preserve">
+    <value>Automatic purge</value>
+  </data>
+  <data name="SmartTrashMaxAge" xml:space="preserve">
+    <value>Delete items older than (days, 0 = never)</value>
+  </data>
+  <data name="SmartTrashMaxSize" xml:space="preserve">
+    <value>Keep the bin under (GB, 0 = no limit)</value>
+  </data>
+  <data name="SmartTrashPurgeNow" xml:space="preserve">
+    <value>Apply now</value>
+  </data>
+  <data name="SmartTrashDone" xml:space="preserve">
+    <value>{0} items processed</value>
+  </data>
+  <data name="WorkspacesDescription" xml:space="preserve">
+    <value>Save the open tabs as a workspace and open them again later</value>
+  </data>
+  <data name="SaveWorkspace" xml:space="preserve">
+    <value>Save tabs as workspace</value>
+  </data>
+  <data name="SaveWorkspaceDescription" xml:space="preserve">
+    <value>Save the open tabs under a name</value>
+  </data>
+  <data name="WorkspaceName" xml:space="preserve">
+    <value>Workspace name</value>
+  </data>
+  <data name="WorkspaceTabs" xml:space="preserve">
+    <value>{0} tabs, saved {1}</value>
+  </data>
+  <data name="ManageWorkspaces" xml:space="preserve">
+    <value>Manage workspaces</value>
+  </data>
+  <data name="VerifyIntegrity" xml:space="preserve">
+    <value>Check integrity</value>
+  </data>
+  <data name="VerifyIntegrityDescription" xml:space="preserve">
+    <value>Save SHA-256 checksums of a folder and find modified or corrupted files later</value>
+  </data>
+  <data name="SortDownloads" xml:space="preserve">
+    <value>Sort downloads</value>
+  </data>
+  <data name="SortDownloadsDescription" xml:space="preserve">
+    <value>Sort a folder by type, date or source, with a preview before moving</value>
+  </data>
+  <data name="WatchFolder" xml:space="preserve">
+    <value>Watch folder</value>
+  </data>
+  <data name="WatchFolderDescription" xml:space="preserve">
+    <value>Get an alert when files appear, change or grow abnormally in a folder</value>
+  </data>
+  <data name="FixPathIssues" xml:space="preserve">
+    <value>Long paths and invalid names</value>
+  </data>
+  <data name="FixPathIssuesDescription" xml:space="preserve">
+    <value>Find paths that are too long and names Windows or the cloud refuse, and fix them</value>
+  </data>
+  <data name="ShareLinksDescription" xml:space="preserve">
+    <value>Manage the temporary download links of the local network</value>
+  </data>
+  <data name="CreateShareLink" xml:space="preserve">
+    <value>Create share link</value>
+  </data>
+  <data name="CreateShareLinkDescription" xml:space="preserve">
+    <value>Create a temporary download link for the computers of the local network</value>
+  </data>
+  <data name="CleanMetadata" xml:space="preserve">
+    <value>Remove metadata</value>
+  </data>
+  <data name="CleanMetadataDescription" xml:space="preserve">
+    <value>Remove GPS position, camera, author and other hidden information from photos and documents</value>
+  </data>
+  <data name="ExtractTextOcr" xml:space="preserve">
+    <value>Extract text (OCR)</value>
+  </data>
+  <data name="ExtractTextOcrDescription" xml:space="preserve">
+    <value>Read the text of an image or scanned PDF and make it searchable</value>
+  </data>
+  <data name="ShowOwnership" xml:space="preserve">
+    <value>Owner and permissions</value>
+  </data>
+  <data name="ShowOwnershipDescription" xml:space="preserve">
+    <value>Show the owner and permissions, or take ownership</value>
+  </data>
+  <data name="ShowFolderSize" xml:space="preserve">
+    <value>Calculate folder size</value>
+  </data>
+  <data name="ShowFolderSizeDescription" xml:space="preserve">
+    <value>Calculate the size of the selected folders, with their largest subfolders</value>
+  </data>
+  <data name="NewDatedFolder" xml:space="preserve">
+    <value>New dated folder</value>
+  </data>
+  <data name="NewDatedFolderDescription" xml:space="preserve">
+    <value>Create a folder named after today's date</value>
+  </data>
+  <data name="CompressIntoTar" xml:space="preserve">
+    <value>Compress to .tar</value>
+  </data>
+  <data name="CompressIntoTarDescription" xml:space="preserve">
+    <value>Put the selection into a tar archive</value>
+  </data>
+  <data name="FavoritesDescription" xml:space="preserve">
+    <value>Open a pinned folder</value>
+  </data>
+  <data name="IntegrityNoManifest" xml:space="preserve">
+    <value>No checksums saved for this folder yet. Save them now, then check the folder later.</value>
+  </data>
+  <data name="IntegrityManifestInfo" xml:space="preserve">
+    <value>{0} checksums saved on {1}</value>
+  </data>
+  <data name="IntegrityIntact" xml:space="preserve">
+    <value>{0} files checked, nothing changed</value>
+  </data>
+  <data name="IntegrityDifferences" xml:space="preserve">
+    <value>{0} files checked: {1} modified, {2} corrupted, {3} missing, {4} added</value>
+  </data>
+  <data name="IntegrityCorrupted" xml:space="preserve">
+    <value>Corrupted: content changed but not the date or size</value>
+  </data>
+  <data name="IntegrityModified" xml:space="preserve">
+    <value>Modified</value>
+  </data>
+  <data name="IntegrityMissing" xml:space="preserve">
+    <value>Missing</value>
+  </data>
+  <data name="IntegrityAdded" xml:space="preserve">
+    <value>Added</value>
+  </data>
+  <data name="IntegrityCreate" xml:space="preserve">
+    <value>Save checksums</value>
+  </data>
+  <data name="SortDownloadsMode" xml:space="preserve">
+    <value>Sort by</value>
+  </data>
+  <data name="SortByType" xml:space="preserve">
+    <value>Type (Images, Documents...)</value>
+  </data>
+  <data name="SortByTypeThenMonth" xml:space="preserve">
+    <value>Type, then month</value>
+  </data>
+  <data name="SortByMonth" xml:space="preserve">
+    <value>Month</value>
+  </data>
+  <data name="SortBySource" xml:space="preserve">
+    <value>Source website</value>
+  </data>
+  <data name="SortOlderThan" xml:space="preserve">
+    <value>Only files older than (days)</value>
+  </data>
+  <data name="SortPreview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="SortApply" xml:space="preserve">
+    <value>Move files</value>
+  </data>
+  <data name="SortPreviewCount" xml:space="preserve">
+    <value>{0} files will be moved</value>
+  </data>
+  <data name="SortDone" xml:space="preserve">
+    <value>{0} files moved, {1} errors</value>
+  </data>
+  <data name="ChooseFolder" xml:space="preserve">
+    <value>Choose folder</value>
+  </data>
+  <data name="PathIssuePathTooLong" xml:space="preserve">
+    <value>Path too long</value>
+  </data>
+  <data name="PathIssueNameTooLong" xml:space="preserve">
+    <value>Name too long</value>
+  </data>
+  <data name="PathIssueReservedName" xml:space="preserve">
+    <value>Name reserved by Windows</value>
+  </data>
+  <data name="PathIssueTrailingDotOrSpace" xml:space="preserve">
+    <value>Ends with a dot or a space</value>
+  </data>
+  <data name="PathIssueLeadingSpace" xml:space="preserve">
+    <value>Starts with a space</value>
+  </data>
+  <data name="PathIssueInvalidCharacter" xml:space="preserve">
+    <value>Invalid character</value>
+  </data>
+  <data name="PathIssueCloudUnsupported" xml:space="preserve">
+    <value>Refused by OneDrive or SharePoint</value>
+  </data>
+  <data name="PathIssueCheckCloud" xml:space="preserve">
+    <value>Also check cloud rules (OneDrive, SharePoint)</value>
+  </data>
+  <data name="PathIssueNoFix" xml:space="preserve">
+    <value>no automatic fix</value>
+  </data>
+  <data name="PathIssueRenameTo" xml:space="preserve">
+    <value>rename to {0}</value>
+  </data>
+  <data name="PathIssueCount" xml:space="preserve">
+    <value>{0} problems found</value>
+  </data>
+  <data name="PathIssueFix" xml:space="preserve">
+    <value>Rename selected</value>
+  </data>
+  <data name="PathIssueFixConfirm" xml:space="preserve">
+    <value>Rename {0} items?</value>
+  </data>
+  <data name="PathIssueFixed" xml:space="preserve">
+    <value>{0} renamed, {1} errors</value>
+  </data>
+  <data name="PathIssueScan" xml:space="preserve">
+    <value>Scan again</value>
+  </data>
+  <data name="WatchMoreAlerts" xml:space="preserve">
+    <value>(and {0} more)</value>
+  </data>
+  <data name="WatchCreated" xml:space="preserve">
+    <value>New file</value>
+  </data>
+  <data name="WatchChanged" xml:space="preserve">
+    <value>Changed</value>
+  </data>
+  <data name="WatchDeleted" xml:space="preserve">
+    <value>Deleted</value>
+  </data>
+  <data name="WatchRenamed" xml:space="preserve">
+    <value>Renamed</value>
+  </data>
+  <data name="WatchGrew" xml:space="preserve">
+    <value>Grew abnormally</value>
+  </data>
+  <data name="WatchFolderTooBig" xml:space="preserve">
+    <value>Folder over its size limit</value>
+  </data>
+  <data name="WatchNoFolder" xml:space="preserve">
+    <value>No folder chosen</value>
+  </data>
+  <data name="WatchSubfolders" xml:space="preserve">
+    <value>Include subfolders</value>
+  </data>
+  <data name="WatchPatterns" xml:space="preserve">
+    <value>Only these files (optional)</value>
+  </data>
+  <data name="WatchGrowthMB" xml:space="preserve">
+    <value>Alert if a file grows by (MB, 0 = off)</value>
+  </data>
+  <data name="WatchMaxFolderGB" xml:space="preserve">
+    <value>Alert if the folder exceeds (GB, 0 = off)</value>
+  </data>
+  <data name="WatchAdd" xml:space="preserve">
+    <value>Watch this folder</value>
+  </data>
+  <data name="WatchAlerts" xml:space="preserve">
+    <value>Latest alerts</value>
+  </data>
+  <data name="WatchClearAlerts" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="ShareLinkOneHour" xml:space="preserve">
+    <value>1 hour</value>
+  </data>
+  <data name="ShareLinkOneDay" xml:space="preserve">
+    <value>1 day</value>
+  </data>
+  <data name="ShareLinkOneWeek" xml:space="preserve">
+    <value>1 week</value>
+  </data>
+  <data name="ShareLinkOneMonth" xml:space="preserve">
+    <value>30 days</value>
+  </data>
+  <data name="ShareLinkLifetime" xml:space="preserve">
+    <value>Expires after</value>
+  </data>
+  <data name="ShareLinkPassword" xml:space="preserve">
+    <value>Password (optional)</value>
+  </data>
+  <data name="ShareLinkMaxDownloads" xml:space="preserve">
+    <value>Maximum downloads (0 = no limit)</value>
+  </data>
+  <data name="ShareLinkLanOnly" xml:space="preserve">
+    <value>The link works only on the local network, while NEXUS is open.</value>
+  </data>
+  <data name="ShareLinkCopied" xml:space="preserve">
+    <value>The link is copied to the clipboard.</value>
+  </data>
+  <data name="CopyLink" xml:space="preserve">
+    <value>Copy link</value>
+  </data>
+  <data name="ShareLinkRemoveExpired" xml:space="preserve">
+    <value>Remove expired links</value>
+  </data>
+  <data name="ConvertDone" xml:space="preserve">
+    <value>{0} files written, {1} errors</value>
+  </data>
+  <data name="MetadataInCopy" xml:space="preserve">
+    <value>Keep the original and write a clean copy</value>
+  </data>
+  <data name="MetadataInPlace" xml:space="preserve">
+    <value>Clean the files themselves</value>
+  </data>
+  <data name="MetadataDone" xml:space="preserve">
+    <value>{0} files cleaned, {1} errors</value>
+  </data>
+  <data name="MetadataNone" xml:space="preserve">
+    <value>nothing found</value>
+  </data>
+  <data name="MetadataGps" xml:space="preserve">
+    <value>GPS position</value>
+  </data>
+  <data name="MetadataCamera" xml:space="preserve">
+    <value>camera</value>
+  </data>
+  <data name="MetadataDate" xml:space="preserve">
+    <value>dates</value>
+  </data>
+  <data name="MetadataAuthor" xml:space="preserve">
+    <value>author</value>
+  </data>
+  <data name="MetadataComment" xml:space="preserve">
+    <value>comments</value>
+  </data>
+  <data name="MetadataSoftware" xml:space="preserve">
+    <value>software</value>
+  </data>
+  <data name="MetadataOther" xml:space="preserve">
+    <value>other information</value>
+  </data>
+  <data name="OcrReading" xml:space="preserve">
+    <value>Reading the text...</value>
+  </data>
+  <data name="OcrUnavailable" xml:space="preserve">
+    <value>No Windows OCR language is installed. Add one in Windows settings, Time and language.</value>
+  </data>
+  <data name="OcrNoText" xml:space="preserve">
+    <value>No text found</value>
+  </data>
+  <data name="OcrDone" xml:space="preserve">
+    <value>Text read. It is now found by the content search.</value>
+  </data>
+  <data name="OwnershipOwner" xml:space="preserve">
+    <value>Owner: {0}</value>
+  </data>
+  <data name="OwnershipInherited" xml:space="preserve">
+    <value>inherited</value>
+  </data>
+  <data name="OwnershipTakeHint" xml:space="preserve">
+    <value>Take ownership makes you the owner with full control (and of the content for a folder). Windows asks for administrator rights.</value>
+  </data>
+  <data name="OwnershipTake" xml:space="preserve">
+    <value>Take ownership</value>
+  </data>
+  <data name="FolderSizeCalculating" xml:space="preserve">
+    <value>Calculating...</value>
+  </data>
+  <data name="FolderSizeResult" xml:space="preserve">
+    <value>{0} in {1} files</value>
+  </data>
 </root>
