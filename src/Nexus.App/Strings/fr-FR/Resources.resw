@@ -5083,6 +5083,21 @@
   <data name="LanFilesToSend" xml:space="preserve">
     <value>{0} élément(s) à envoyer : {1}</value>
   </data>
+  <data name="LanAddFiles" xml:space="preserve">
+    <value>Ajouter des fichiers</value>
+  </data>
+  <data name="LanAddFolder" xml:space="preserve">
+    <value>Ajouter un dossier</value>
+  </data>
+  <data name="LanClearFiles" xml:space="preserve">
+    <value>Vider</value>
+  </data>
+  <data name="LanNoFilesToSend" xml:space="preserve">
+    <value>Rien à envoyer pour le moment. Glissez des fichiers ou dossiers ici, ou utilisez les boutons ci-dessus.</value>
+  </data>
+  <data name="LanAddToSend" xml:space="preserve">
+    <value>Ajouter aux éléments à envoyer</value>
+  </data>
   <data name="LanStartFailed" xml:space="preserve">
     <value>Impossible d'activer le réseau local : {0}</value>
   </data>

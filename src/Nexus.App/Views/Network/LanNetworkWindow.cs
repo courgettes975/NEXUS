@@ -30,6 +30,7 @@ namespace Files.App.Views.Network
 				if (frame.Content is LanNetworkPage page)
 				{
 					current.SetTitleBar(page.TitleBarElement);
+					page.WindowHandle = WinRT.Interop.WindowNative.GetWindowHandle(current);
 					if (filesToSend is not null)
 						page.ViewModel.FilesToSend = filesToSend;
 				}

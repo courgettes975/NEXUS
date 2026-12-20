@@ -107,6 +107,74 @@ namespace Files.App.Services
 		}
 
 		/// <inheritdoc/>
+		public unsafe bool Open_FileOpenDialogMultiple(nint hWnd, bool pickFoldersOnly, Environment.SpecialFolder defaultFolder, out IReadOnlyList<string> paths)
+		{
+			var result = new List<string>();
+			paths = result;
+
+			try
+			{
+				HRESULT hr = PInvoke.CoCreateInstance(typeof(FileOpenDialog).GUID, null, CLSCTX.CLSCTX_INPROC_SERVER, out IFileOpenDialog? pDialog);
+				if (hr.Failed || pDialog is null)
+				{
+					App.Logger.LogError("Failed to create IFileOpenDialog COM object. HRESULT: 0x{0:X8}", hr.Value);
+					return false;
+				}
+
+				var options = FILEOPENDIALOGOPTIONS.FOS_ALLOWMULTISELECT | FILEOPENDIALOGOPTIONS.FOS_FORCEFILESYSTEM | FILEOPENDIALOGOPTIONS.FOS_PATHMUSTEXIST;
+				if (pickFoldersOnly)
+					options |= FILEOPENDIALOGOPTIONS.FOS_PICKFOLDERS;
+				else
+					options |= FILEOPENDIALOGOPTIONS.FOS_FILEMUSTEXIST;
+
+				pDialog.SetOptions(options);
+
+				if (PInvoke.SHCreateItemFromParsingName(Environment.GetFolderPath(defaultFolder), null, out IShellItem defaultFolderShellItem).Succeeded)
+					pDialog.SetDefaultFolder(defaultFolderShellItem);
+
+				hr = pDialog.Show(new HWND(hWnd));
+				if (hr.Value == unchecked((int)0x800704C7)) // HRESULT_FROM_WIN32(ERROR_CANCELLED)
+					return false;
+
+				if (hr.Failed)
+				{
+					App.Logger.LogError("Failed to show FileOpenDialog. HRESULT: 0x{0:X8}", hr.Value);
+					return false;
+				}
+
+				if (pDialog.GetResults(out IShellItemArray pResults).Failed || pResults is null || pResults.GetCount(out uint count).Failed)
+					return false;
+
+				for (uint index = 0; index < count; index++)
+				{
+					if (pResults.GetItemAt(index, out IShellItem item).Failed || item is null)
+						continue;
+
+					if (item.GetDisplayName(SIGDN.SIGDN_FILESYSPATH, out var lpPath).Failed)
+						continue;
+
+					try
+					{
+						var path = lpPath.ToString();
+						if (!string.IsNullOrEmpty(path))
+							result.Add(path);
+					}
+					finally
+					{
+						PInvoke.CoTaskMemFree(lpPath);
+					}
+				}
+
+				return result.Count > 0;
+			}
+			catch (Exception ex)
+			{
+				App.Logger.LogError(ex, "Unexpected error while opening FileOpenDialog.");
+				return false;
+			}
+		}
+
+		/// <inheritdoc/>
 		public unsafe bool Open_FileSaveDialog(nint hWnd, bool pickFoldersOnly, string[] filters, Environment.SpecialFolder defaultFolder, out string filePath)
 		{
 			filePath = string.Empty;

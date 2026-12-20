@@ -5089,6 +5089,21 @@
   <data name="LanFilesToSend" xml:space="preserve">
     <value>{0} item(s) to send: {1}</value>
   </data>
+  <data name="LanAddFiles" xml:space="preserve">
+    <value>Add files</value>
+  </data>
+  <data name="LanAddFolder" xml:space="preserve">
+    <value>Add a folder</value>
+  </data>
+  <data name="LanClearFiles" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="LanNoFilesToSend" xml:space="preserve">
+    <value>Nothing to send yet. Drop files or folders here, or use the buttons above.</value>
+  </data>
+  <data name="LanAddToSend" xml:space="preserve">
+    <value>Add to the items to send</value>
+  </data>
   <data name="LanStartFailed" xml:space="preserve">
     <value>Could not turn on the local network: {0}</value>
   </data>

@@ -152,7 +152,9 @@ Code neuf dans src/Nexus.Network, sans dependance a l'application, teste par tes
 
 Integration dans l'app : service `LanNetworkService` (demarre au lancement si le reseau est active), fenetre "Reseau local" (postes, appairage, discussion, envoi avec progression), entrees "Envoyer a un poste du reseau" et "Reseau local" dans le clic droit, notifications Windows. Profil dans LocalFolder\Network, fichiers recus dans Telechargements\NEXUS.
 
-Reste a faire : historique de discussion sur disque, regle de pare-feu a l'installation, glisser-deposer vers un poste.
+Dans la fenetre "Reseau local", zone d'envoi du poste choisi : boutons "Ajouter des fichiers" et "Ajouter un dossier" (selection multiple), glisser-deposer de fichiers ou dossiers, bouton "Vider". Les dossiers sont envoyes avec leurs sous-dossiers.
+
+Reste a faire : historique de discussion sur disque, regle de pare-feu a l'installation.
 
 ## 11. Fonction 10 : connexions distantes FTP, SFTP, WebDAV (17/12/2026)
 

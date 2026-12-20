@@ -23,6 +23,16 @@ namespace Files.App.Data.Contracts
 		bool Open_FileOpenDialog(nint hWnd, bool pickFoldersOnly, string[] filters, Environment.SpecialFolder defaultFolder, out string filePath, Guid? clientGuid = null);
 
 		/// <summary>
+		/// Opens FileOpenDialog and lets the user choose several files or several folders.
+		/// </summary>
+		/// <param name="hWnd">The Window handle that the dialog launches based on.</param>
+		/// <param name="pickFoldersOnly">The value that indicates whether the picker is only for folders.</param>
+		/// <param name="defaultFolder">The folder shown the first time.</param>
+		/// <param name="paths">The file system paths that the user chose.</param>
+		/// <returns>True if at least one item was chosen; otherwise, false.</returns>
+		bool Open_FileOpenDialogMultiple(nint hWnd, bool pickFoldersOnly, Environment.SpecialFolder defaultFolder, out IReadOnlyList<string> paths);
+
+		/// <summary>
 		/// Opens a common dialog called FileSaveDialog through native Win32API.
 		/// </summary>
 		/// <param name="hWnd">The Window handle that the dialog launches based on.</param>
