@@ -5959,6 +5959,9 @@
   <data name="VaultPasswordEmpty" xml:space="preserve">
     <value>Type a password.</value>
   </data>
+  <data name="VaultNewFolderName" xml:space="preserve">
+    <value>NEXUS vault</value>
+  </data>
   <data name="VaultPasswordMismatch" xml:space="preserve">
     <value>The two passwords differ.</value>
   </data>
