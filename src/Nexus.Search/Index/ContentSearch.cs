@@ -44,9 +44,18 @@ public static class ContentSearch
 		".pdf", ".doc", ".xls", ".ppt", ".rtf",
 	};
 
+	/// <summary>Text recognized by OCR in images and scanned PDF files, also searched when set.</summary>
+	public static Ocr.OcrTextStore? OcrStore { get; set; }
+
 	public static bool CanSearch(IndexedItem item)
 	{
-		if (item.IsDirectory || item.Size > MaxFileSize)
+		if (item.IsDirectory)
+			return false;
+
+		if (OcrStore?.Has(item.Path, item.Size, item.ModifiedUtc) == true)
+			return true;
+
+		if (item.Size > MaxFileSize)
 			return false;
 
 		var extension = Path.GetExtension(item.Name);
@@ -105,7 +114,18 @@ public static class ContentSearch
 	{
 		try
 		{
+			if (OcrStore?.TryGet(item.Path, item.Size, item.ModifiedUtc) is { } recognized)
+			{
+				var flat = recognized.ReplaceLineEndings(" ");
+				var found = CultureInfo.InvariantCulture.CompareInfo.IndexOf(flat, phrase, Options);
+				if (found >= 0)
+					return new ContentMatch(item, 0, Excerpt(flat, found, phrase.Length));
+			}
+
 			var extension = Path.GetExtension(item.Name);
+			if (item.Size > MaxFileSize || !(TextExtensions.Contains(extension) || DocumentExtensions.Contains(extension) || ExtractedExtensions.Contains(extension)))
+				return null;
+
 			if (ExtractedExtensions.Contains(extension))
 				return FindInExtracted(item, extension, phrase, cancellationToken);
 
