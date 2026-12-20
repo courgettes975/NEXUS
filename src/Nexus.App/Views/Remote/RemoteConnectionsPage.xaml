@@ -1,4 +1,4 @@
-<!--  Copyright (c) NEXUS. Licensed under the MIT License.  -->
+<!--  Copyright (c) NEXUS. SPDX-License-Identifier: GPL-3.0-or-later  -->
 <Page
 	x:Class="Files.App.Views.Remote.RemoteConnectionsPage"
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"

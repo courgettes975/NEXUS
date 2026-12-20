@@ -47,7 +47,7 @@ struct SettingsView: View {
                 Image(nsImage: NSApp.applicationIconImage).resizable().frame(width: 96, height: 96)
                 Text("NEXUS pour macOS").font(.title2.bold())
                 Text("Version \(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "")")
-                Text("Base sur Files (files.community), licences MIT et MPL-2.0. Modules Nexus en .NET \(bridgeVersion).")
+                Text("Licence GPL-3.0-or-later. Base sur Files (files.community), licences MIT et MPL-2.0. Modules Nexus en .NET \(bridgeVersion).")
                     .font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
             .padding()

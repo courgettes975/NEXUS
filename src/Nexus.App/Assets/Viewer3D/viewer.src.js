@@ -1,5 +1,5 @@
 // Copyright (c) NEXUS
-// Licensed under the MIT License.
+// SPDX-License-Identifier: GPL-3.0-or-later
 // 3D preview for NEXUS: bundled with esbuild into viewer.js (three.js, MIT).
 
 import * as THREE from 'three';

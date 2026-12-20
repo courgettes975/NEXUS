@@ -28,4 +28,4 @@ Windows 10/11, Visual Studio 2022 ou plus recent avec les charges de travail .NE
 
 ## Licence
 
-Code d'origine de Files : MIT ([LICENSE-MIT](LICENSE-MIT)) et MPL-2.0 ([LICENSE-MPL](LICENSE-MPL)) selon l'en-tete SPDX de chaque fichier. Voir [LICENSE](LICENSE) et [.github/NOTICE.md](.github/NOTICE.md).
+NEXUS est distribue sous licence GPL-3.0-or-later ([LICENSE](LICENSE)). Le code d'origine de Files garde sa licence : MIT ([LICENSE-MIT](LICENSE-MIT)) ou MPL-2.0 ([LICENSE-MPL](LICENSE-MPL)) selon l'en-tete de chaque fichier. Details et permission supplementaire pour 7-Zip et les composants Microsoft : [LICENSING.md](LICENSING.md). Composants tiers : [.github/NOTICE.md](.github/NOTICE.md).

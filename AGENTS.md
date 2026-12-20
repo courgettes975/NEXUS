@@ -276,5 +276,7 @@ Project folders and files use NEXUS names, but each renamed project keeps its or
 This repository is NEXUS, a fork of Files. Target layout and migration plan: `docs/correspondance.md`.
 
 - Keep the original copyright and SPDX headers (MIT or MPL-2.0) on files that come from Files.
+- NEXUS is licensed GPL-3.0-or-later (`LICENSE`, `LICENSING.md`). New NEXUS files start with `// Copyright (c) NEXUS` and `// SPDX-License-Identifier: GPL-3.0-or-later` (XML/XAML: `<!--  Copyright (c) NEXUS. SPDX-License-Identifier: GPL-3.0-or-later  -->`).
+- NEXUS is licensed GPL-3.0-or-later (`LICENSE`, `LICENSING.md`). New NEXUS files start with `// Copyright (c) NEXUS` and `// SPDX-License-Identifier: GPL-3.0-or-later` (XML/XAML: `<!--  Copyright (c) NEXUS. SPDX-License-Identifier: GPL-3.0-or-later  -->`).
 - New NEXUS modules live in `src/Nexus.<Module>/` with the `Nexus.<Module>` namespace.
 - Move code out of `Files.App` one module at a time, and verify the Windows build after each move.
