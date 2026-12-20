@@ -214,12 +214,19 @@
 					<Button Command="{x:Bind ViewModel.CancelPairingCommand}" Content="{helpers:ResourceString Name=Cancel}" />
 				</StackPanel>
 
-				<!--  Files chosen in the explorer  -->
+				<!--  Files and folders to send: picked, dropped or chosen in the explorer  -->
 				<Grid
 					Grid.Row="2"
+					Padding="12"
+					AllowDrop="True"
+					Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+					BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+					BorderThickness="1"
 					ColumnSpacing="8"
-					RowSpacing="4"
-					Visibility="{x:Bind ViewModel.HasFilesToSend, Mode=OneWay}">
+					CornerRadius="{StaticResource ControlCornerRadius}"
+					DragOver="SendArea_DragOver"
+					Drop="SendArea_Drop"
+					RowSpacing="8">
 					<Grid.ColumnDefinitions>
 						<ColumnDefinition Width="*" />
 						<ColumnDefinition Width="Auto" />
@@ -228,24 +235,52 @@
 					<Grid.RowDefinitions>
 						<RowDefinition Height="Auto" />
 						<RowDefinition Height="Auto" />
+						<RowDefinition Height="Auto" />
 					</Grid.RowDefinitions>
+					<StackPanel
+						Grid.ColumnSpan="3"
+						Orientation="Horizontal"
+						Spacing="8">
+						<Button Click="AddFiles_Click" IsEnabled="{x:Bind ViewModel.CanEditFiles, Mode=OneWay}">
+							<StackPanel Orientation="Horizontal" Spacing="8">
+								<FontIcon FontSize="14" Glyph="&#xE8A5;" />
+								<TextBlock Text="{helpers:ResourceString Name=LanAddFiles}" />
+							</StackPanel>
+						</Button>
+						<Button Click="AddFolder_Click" IsEnabled="{x:Bind ViewModel.CanEditFiles, Mode=OneWay}">
+							<StackPanel Orientation="Horizontal" Spacing="8">
+								<FontIcon FontSize="14" Glyph="&#xE8B7;" />
+								<TextBlock Text="{helpers:ResourceString Name=LanAddFolder}" />
+							</StackPanel>
+						</Button>
+						<Button
+							Command="{x:Bind ViewModel.ClearFilesCommand}"
+							Content="{helpers:ResourceString Name=LanClearFiles}"
+							IsEnabled="{x:Bind ViewModel.HasFilesToSend, Mode=OneWay}" />
+					</StackPanel>
 					<TextBlock
+						Grid.Row="1"
 						VerticalAlignment="Center"
+						Foreground="{ThemeResource TextFillColorSecondaryBrush}"
 						Text="{x:Bind ViewModel.FilesToSendText, Mode=OneWay}"
-						TextTrimming="CharacterEllipsis" />
+						TextWrapping="Wrap" />
 					<Button
+						Grid.Row="1"
 						Grid.Column="1"
+						VerticalAlignment="Center"
 						Command="{x:Bind ViewModel.SendFilesCommand}"
 						Content="{helpers:ResourceString Name=LanSendFiles}"
 						IsEnabled="{x:Bind ViewModel.CanSendFiles, Mode=OneWay}"
 						Style="{ThemeResource AccentButtonStyle}" />
 					<Button
+						Grid.Row="1"
 						Grid.Column="2"
+						VerticalAlignment="Center"
 						Command="{x:Bind ViewModel.CancelTransferCommand}"
 						Content="{helpers:ResourceString Name=Cancel}"
 						IsEnabled="{x:Bind ViewModel.IsTransferring, Mode=OneWay}" />
 					<ProgressBar
-						Grid.Row="1"
+						Grid.Row="2"
 						Grid.ColumnSpan="3"
 						Maximum="100"
 						Visibility="{x:Bind ViewModel.IsTransferring, Mode=OneWay}"

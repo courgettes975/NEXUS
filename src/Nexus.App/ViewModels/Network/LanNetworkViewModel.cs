@@ -36,6 +36,7 @@ namespace Files.App.ViewModels.Network
 			SendClipboardCommand = new AsyncRelayCommand(SendClipboardAsync);
 			SendFilesCommand = new AsyncRelayCommand(SendFilesAsync);
 			CancelTransferCommand = new RelayCommand(() => _transferCancellation?.Cancel());
+			ClearFilesCommand = new RelayCommand(() => FilesToSend = []);
 			OpenReceiveFolderCommand = new AsyncRelayCommand(OpenReceiveFolderAsync);
 		}
 
@@ -124,6 +125,7 @@ namespace Files.App.ViewModels.Network
 				if (SetProperty(ref _FilesToSend, value))
 				{
 					OnPropertyChanged(nameof(FilesToSendText));
+					OnPropertyChanged(nameof(HasFilesToSend));
 					RefreshState();
 				}
 			}
@@ -131,11 +133,14 @@ namespace Files.App.ViewModels.Network
 
 		public string FilesToSendText
 			=> FilesToSend.Count == 0
-				? string.Empty
+				? Strings.LanNoFilesToSend.GetLocalizedResource()
 				: string.Format(Strings.LanFilesToSend.GetLocalizedResource(), FilesToSend.Count, string.Join(", ", FilesToSend.Take(3).Select(Path.GetFileName)) + (FilesToSend.Count > 3 ? ", ..." : string.Empty));
 
 		public bool HasFilesToSend
 			=> FilesToSend.Count > 0;
+
+		public bool CanEditFiles
+			=> !IsTransferring;
 
 		public bool IsDisabled
 			=> !Service.IsRunning;
@@ -175,6 +180,8 @@ namespace Files.App.ViewModels.Network
 
 		public ICommand CancelTransferCommand { get; }
 
+		public ICommand ClearFilesCommand { get; }
+
 		public ICommand OpenReceiveFolderCommand { get; }
 
 		private void SelectedPeer_PropertyChanged(object? sender, PropertyChangedEventArgs e)
@@ -193,6 +200,24 @@ namespace Files.App.ViewModels.Network
 			OnPropertyChanged(nameof(CanForget));
 			OnPropertyChanged(nameof(CanChat));
 			OnPropertyChanged(nameof(CanSendFiles));
+			OnPropertyChanged(nameof(CanEditFiles));
+		}
+
+		/// <summary>Adds files or folders to the send list, from a picker or a drop, without duplicates.</summary>
+		public void AddFilesToSend(IEnumerable<string> paths)
+		{
+			if (IsTransferring)
+				return;
+
+			var list = FilesToSend.ToList();
+			foreach (var path in paths)
+			{
+				if (!string.IsNullOrWhiteSpace(path) && !list.Contains(path, StringComparer.OrdinalIgnoreCase))
+					list.Add(path);
+			}
+
+			if (list.Count != FilesToSend.Count)
+				FilesToSend = list;
 		}
 
 		private async Task EnableAsync()
