@@ -1,4 +1,4 @@
 // Copyright (c) NEXUS
-// Licensed under the MIT License.
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 [assembly: Microsoft.VisualStudio.TestTools.UnitTesting.DoNotParallelize]

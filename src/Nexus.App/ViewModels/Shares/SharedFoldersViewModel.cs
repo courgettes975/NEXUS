@@ -1,5 +1,5 @@
 // Copyright (c) NEXUS
-// Licensed under the MIT License.
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 using Files.App.Services.Network;
 using Microsoft.Extensions.Logging;

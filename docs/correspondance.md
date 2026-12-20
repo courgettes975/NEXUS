@@ -51,7 +51,7 @@ Source : files-community/Files (branche main, 17/12/2026), WinUI 3 / .NET, envir
 
 ## 3. Points d'attention
 
-- Licence : Files n'est plus 100 % MIT. Environ 900 fichiers sont MIT et environ 290 fichiers (les plus recents) portent l'en-tete SPDX MPL-2.0. La MPL impose de garder ces fichiers sous MPL et leur source publique s'ils sont modifies et distribues. Il faut conserver LICENSE-MIT, LICENSE-MPL, NOTICE et les en-tetes.
+- Licence : Files n'est plus 100 % MIT. Environ 900 fichiers sont MIT et environ 290 fichiers (les plus recents) portent l'en-tete SPDX MPL-2.0. La MPL impose de garder ces fichiers sous MPL et leur source publique s'ils sont modifies et distribues. Il faut conserver LICENSE-MIT, LICENSE-MPL, NOTICE et les en-tetes. Le code ajoute par NEXUS est sous GPL-3.0-or-later (LICENSE, LICENSING.md).
 - Files.App est un monolithe tres couple (namespace global, injection de dependances centrale). Le decouper en 17 assemblies est un gros chantier : a faire par etapes.
 - Les projets C++ (Launcher, OpenDialog, SaveDialog) et le serveur WinRT doivent rester des projets separes.
 - Le build exige Windows + Visual Studio (WinUI 3, MSIX) : il se fait sur votre PC, pas dans le cloud.
