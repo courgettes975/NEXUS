@@ -248,6 +248,76 @@
 				FontWeight="Medium"
 				Text="{helpers:ResourceString Name=SettingsContextMenu/Text}" />
 
+			<!--  NEXUS items of the right click  -->
+			<wctcontrols:SettingsExpander Description="{helpers:ResourceString Name=NexusContextMenuItemsDescription}" Header="{helpers:ResourceString Name=NexusContextMenuItems}">
+				<wctcontrols:SettingsExpander.HeaderIcon>
+					<FontIcon Glyph="&#xE71D;" />
+				</wctcontrols:SettingsExpander.HeaderIcon>
+				<wctcontrols:SettingsExpander.Items>
+					<wctcontrols:SettingsCard Description="{helpers:ResourceString Name=NexusCompactContextMenuDescription}" Header="{helpers:ResourceString Name=NexusCompactContextMenu}">
+						<ToggleSwitch AutomationProperties.Name="{helpers:ResourceString Name=NexusCompactContextMenu}" IsOn="{x:Bind ViewModel.NexusCompactContextMenu, Mode=TwoWay}" />
+					</wctcontrols:SettingsCard>
+					<wctcontrols:SettingsCard HorizontalContentAlignment="Stretch" ContentAlignment="Vertical">
+						<StackPanel HorizontalAlignment="Stretch" Spacing="8">
+							<Button Command="{x:Bind ViewModel.ResetNexusMenuCommand}" Content="{helpers:ResourceString Name=NexusContextMenuReset}" />
+							<ListView
+								MaxHeight="560"
+								HorizontalAlignment="Stretch"
+								AllowDrop="True"
+								CanDragItems="True"
+								CanReorderItems="True"
+								ItemsSource="{x:Bind ViewModel.NexusMenuItems}"
+								SelectionMode="None">
+								<ListView.ItemTemplate>
+									<DataTemplate x:DataType="vm:NexusMenuItemSetting">
+										<Grid ColumnSpacing="8">
+											<Grid.ColumnDefinitions>
+												<ColumnDefinition Width="Auto" />
+												<ColumnDefinition Width="Auto" />
+												<ColumnDefinition Width="*" />
+												<ColumnDefinition Width="Auto" />
+												<ColumnDefinition Width="Auto" />
+											</Grid.ColumnDefinitions>
+											<CheckBox
+												MinWidth="0"
+												AutomationProperties.Name="{x:Bind Label}"
+												IsChecked="{x:Bind IsShown, Mode=TwoWay}" />
+											<FontIcon
+												Grid.Column="1"
+												FontSize="16"
+												Glyph="{x:Bind Glyph}" />
+											<TextBlock
+												Grid.Column="2"
+												VerticalAlignment="Center"
+												Text="{x:Bind Label}"
+												TextTrimming="CharacterEllipsis" />
+											<Button
+												Grid.Column="3"
+												Padding="6"
+												AutomationProperties.Name="{helpers:ResourceString Name=NexusMoveUp}"
+												Background="Transparent"
+												BorderThickness="0"
+												Command="{x:Bind MoveUpCommand}">
+												<FontIcon FontSize="12" Glyph="&#xE70E;" />
+											</Button>
+											<Button
+												Grid.Column="4"
+												Padding="6"
+												AutomationProperties.Name="{helpers:ResourceString Name=NexusMoveDown}"
+												Background="Transparent"
+												BorderThickness="0"
+												Command="{x:Bind MoveDownCommand}">
+												<FontIcon FontSize="12" Glyph="&#xE70D;" />
+											</Button>
+										</Grid>
+									</DataTemplate>
+								</ListView.ItemTemplate>
+							</ListView>
+						</StackPanel>
+					</wctcontrols:SettingsCard>
+				</wctcontrols:SettingsExpander.Items>
+			</wctcontrols:SettingsExpander>
+
 			<!--  Context menu options  -->
 			<wctcontrols:SettingsExpander Header="{helpers:ResourceString Name=ContextMenuOptions}">
 				<wctcontrols:SettingsExpander.HeaderIcon>
