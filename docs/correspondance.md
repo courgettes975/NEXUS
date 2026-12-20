@@ -441,3 +441,26 @@ Fonction 3 de la feuille de route 2, dans le volet d'apercu (Alt+P).
 Tests : tests/UnitTests/Nexus.Preview.Tests/CadTests.cs (2 tests ; le projet compile les sources de Nexus.Preview/Cad, Linux OK).
 
 Pour regenerer viewer.js : npm i three@0.187.0 esbuild, puis esbuild viewer.src.js --bundle --minify --format=iife --target=es2020 --outfile=viewer.js.
+
+## 32. Outils du quotidien et clic droit personnalisable (20/12/2026)
+
+Feuille de route 3. Coeurs testables dans les modules, fenetres construites en code dans Nexus.App/Views/Tools (ToolWindow, ToolUi), actions dans Nexus.App/Actions/Tools.
+
+| Outil | Coeur | Appli |
+|---|---|---|
+| Corbeille intelligente : recherche, filtre par date, restauration, purge auto (age, taille) | Nexus.Automation/Trash | SmartTrashService, SmartTrashWindow ; purge auto au demarrage |
+| Espaces de travail (ensembles d'onglets) | Nexus.Automation/Workspaces | WorkspaceService, WorkspacesWindow ; sous-menu du clic droit |
+| Verification d'integrite SHA-256 (modifie, corrompu, manquant, ajoute) | Nexus.Security/Integrity | IntegrityWindow ; empreintes dans nexus-integrite.json du dossier |
+| Tri auto des telechargements avec apercu (type, mois, site d'origine) | Nexus.Automation/Sorting | DownloadsSorterWindow ; site lu dans Zone.Identifier |
+| Nettoyage des metadonnees (JPEG, PNG, Office) | Nexus.Security/Metadata | MetadataDialog (copie ou sur place) |
+| OCR images et PDF scannes, texte cherchable | Nexus.Search/Ocr | OcrService (Windows.Media.Ocr), OcrWindow ; ContentSearch lit le texte OCR |
+| Liens de partage temporaires LAN (expiration, mot de passe, nombre max) | Nexus.Network/Links | ShareLinkService (port 47802, reseau local seulement), ShareLinksWindow |
+| Surveillance de dossier avec alertes | Nexus.Automation/Watch | FolderWatchService (FileSystemWatcher, notifications), FolderWatchWindow |
+| Chemins longs et noms invalides (Windows, OneDrive/SharePoint) | Nexus.Sync/Paths | PathIssuesWindow |
+| Conversion rapide (images, PDF vers images, audio, video) | Nexus.Automation/Convert | ConvertService (ImageBatch, Windows.Data.Pdf, MediaTranscoder) |
+
+Options du clic droit ajoutees : copier le chemin (Windows, guillemets, UNC, WSL, barres obliques, file:///), terminal ici (PowerShell, cmd, WSL, admin ou non), nouveau dossier date, dossier a partir de la selection, compresser (zip, 7z, tar) et extraire, envoyer vers un poste NEXUS, proprietaire et permissions (reprise par icacls avec le SID), dupliquer avec suffixe (copie, v2, date), favoris et epingler, taille du dossier.
+
+Parametres > General > "Elements NEXUS du clic droit" : case par element, ordre (fleches ou glisser), mode compact (un seul sous-menu NEXUS). Reglages NexusContextMenuOrder, NexusContextMenuHidden, NexusCompactContextMenu ; menu construit par Data/Factories/NexusContextMenu.cs.
+
+Tests : ToolsTests (Automation), IntegrityMetadataTests (Security), ShareLinkTests (Network), OcrTextStoreTests (Search), PathsTests (Sync).

@@ -136,6 +136,13 @@ namespace Files.App.Helpers
 				// Starts watching the folders of the automation rules; its lists are bound to the UI.
 				MainWindow.Instance.DispatcherQueue.TryEnqueue(() =>
 					SafetyExtensions.IgnoreExceptions(() => Ioc.Default.GetRequiredService<Files.App.Services.Automation.AutomationService>().Start(), App.Logger));
+
+				// NEXUS tools: OCR text in the content search, folder watches, share links and recycle bin purge.
+				SafetyExtensions.IgnoreExceptions(Files.App.Services.Tools.OcrService.Register, App.Logger);
+				SafetyExtensions.IgnoreExceptions(() => Ioc.Default.GetRequiredService<Files.App.Services.Tools.FolderWatchService>().Start(), App.Logger);
+				MainWindow.Instance.DispatcherQueue.TryEnqueue(() =>
+					SafetyExtensions.IgnoreExceptions(() => Ioc.Default.GetRequiredService<Files.App.Services.Tools.ShareLinkService>().StartIfNeeded(), App.Logger));
+				await SafetyExtensions.IgnoreExceptions(async () => { await Files.App.Services.Tools.SmartTrashService.AutoPurgeAsync(); }, App.Logger);
 			});
 
 			_ = Task.Run(async () =>
@@ -381,6 +388,8 @@ namespace Files.App.Helpers
 					.AddSingleton<Files.App.Services.Automation.AutomationService>()
 					.AddSingleton<Files.App.Services.Sync.FolderSyncService>()
 					.AddSingleton<Files.App.Services.Notes.FileNotesService>()
+					.AddSingleton<Files.App.Services.Tools.ShareLinkService>()
+					.AddSingleton<Files.App.Services.Tools.FolderWatchService>()
 					// ViewModels
 					.AddSingleton<MainPageViewModel>()
 					.AddSingleton<InfoPaneViewModel>()

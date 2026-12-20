@@ -6436,4 +6436,499 @@
   <data name="CadEntities" xml:space="preserve">
     <value>Entités IFC</value>
   </data>
+  <data name="NexusContextMenuItems" xml:space="preserve">
+    <value>Éléments NEXUS du clic droit</value>
+  </data>
+  <data name="NexusContextMenuItemsDescription" xml:space="preserve">
+    <value>Cochez les éléments à afficher, faites-les glisser ou utilisez les flèches pour changer leur ordre</value>
+  </data>
+  <data name="NexusCompactContextMenu" xml:space="preserve">
+    <value>Menu compact</value>
+  </data>
+  <data name="NexusCompactContextMenuDescription" xml:space="preserve">
+    <value>Range tous les éléments NEXUS dans un seul sous-menu NEXUS</value>
+  </data>
+  <data name="NexusContextMenuReset" xml:space="preserve">
+    <value>Rétablir le menu par défaut</value>
+  </data>
+  <data name="NexusMoveUp" xml:space="preserve">
+    <value>Monter</value>
+  </data>
+  <data name="NexusMoveDown" xml:space="preserve">
+    <value>Descendre</value>
+  </data>
+  <data name="CopyPathAs" xml:space="preserve">
+    <value>Copier le chemin</value>
+  </data>
+  <data name="CopyPathWindows" xml:space="preserve">
+    <value>Chemin Windows</value>
+  </data>
+  <data name="CopyPathQuoted" xml:space="preserve">
+    <value>Chemin entre guillemets</value>
+  </data>
+  <data name="CopyPathUnc" xml:space="preserve">
+    <value>Chemin réseau (UNC)</value>
+  </data>
+  <data name="CopyPathWsl" xml:space="preserve">
+    <value>Chemin WSL (/mnt/c)</value>
+  </data>
+  <data name="CopyPathUnix" xml:space="preserve">
+    <value>Chemin avec barres obliques</value>
+  </data>
+  <data name="CopyPathUrl" xml:space="preserve">
+    <value>Adresse fichier (file:///)</value>
+  </data>
+  <data name="CopyPathAsDescription" xml:space="preserve">
+    <value>Copier le chemin des éléments sélectionnés sous une autre forme</value>
+  </data>
+  <data name="OpenTerminalHere" xml:space="preserve">
+    <value>Ouvrir un terminal ici</value>
+  </data>
+  <data name="OpenTerminalHereDescription" xml:space="preserve">
+    <value>Ouvrir PowerShell, cmd ou WSL dans ce dossier</value>
+  </data>
+  <data name="TerminalAsAdmin" xml:space="preserve">
+    <value>{0} (administrateur)</value>
+  </data>
+  <data name="DuplicateWithSuffix" xml:space="preserve">
+    <value>Dupliquer avec suffixe</value>
+  </data>
+  <data name="DuplicateWithSuffixDescription" xml:space="preserve">
+    <value>Faire une copie à côté de l'élément avec un suffixe</value>
+  </data>
+  <data name="DuplicateCopy" xml:space="preserve">
+    <value>nom - copie</value>
+  </data>
+  <data name="DuplicateCopyWord" xml:space="preserve">
+    <value>copie</value>
+  </data>
+  <data name="DuplicateVersion" xml:space="preserve">
+    <value>nom_v2</value>
+  </data>
+  <data name="DuplicateDate" xml:space="preserve">
+    <value>nom_date</value>
+  </data>
+  <data name="ConvertTo" xml:space="preserve">
+    <value>Convertir en</value>
+  </data>
+  <data name="ConvertToDescription" xml:space="preserve">
+    <value>Convertir des images, PDF, fichiers audio et vidéo dans un autre format</value>
+  </data>
+  <data name="Workspaces" xml:space="preserve">
+    <value>Espaces de travail</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Favoris</value>
+  </data>
+  <data name="ShareLinkPagePasswordTitle" xml:space="preserve">
+    <value>Fichier protégé</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Télécharger</value>
+  </data>
+  <data name="ShareLinkPageWrongPassword" xml:space="preserve">
+    <value>Mot de passe incorrect.</value>
+  </data>
+  <data name="ShareLinkPageNotFound" xml:space="preserve">
+    <value>Ce lien n'existe pas.</value>
+  </data>
+  <data name="ShareLinkPageExpired" xml:space="preserve">
+    <value>Ce lien a expiré.</value>
+  </data>
+  <data name="ShareLinkPageTooManyAttempts" xml:space="preserve">
+    <value>Trop d'essais, réessayez dans une minute.</value>
+  </data>
+  <data name="ShareLinkExpired" xml:space="preserve">
+    <value>Expiré</value>
+  </data>
+  <data name="ShareLinkExpiresOn" xml:space="preserve">
+    <value>Expire le {0}</value>
+  </data>
+  <data name="ShareLinks" xml:space="preserve">
+    <value>Liens de partage</value>
+  </data>
+  <data name="ShareLinkDownloaded" xml:space="preserve">
+    <value>{0} a été téléchargé depuis un autre poste</value>
+  </data>
+  <data name="SmartTrash" xml:space="preserve">
+    <value>Corbeille intelligente</value>
+  </data>
+  <data name="SmartTrashDescription" xml:space="preserve">
+    <value>Chercher dans les éléments supprimés, les restaurer par date et purger la corbeille automatiquement</value>
+  </data>
+  <data name="SmartTrashSearch" xml:space="preserve">
+    <value>Chercher dans les éléments supprimés</value>
+  </data>
+  <data name="SmartTrashFrom" xml:space="preserve">
+    <value>Supprimé depuis le</value>
+  </data>
+  <data name="SmartTrashTo" xml:space="preserve">
+    <value>Supprimé jusqu'au</value>
+  </data>
+  <data name="SmartTrashCount" xml:space="preserve">
+    <value>{0} éléments, {1}</value>
+  </data>
+  <data name="SmartTrashRestoreSelected" xml:space="preserve">
+    <value>Restaurer la sélection</value>
+  </data>
+  <data name="SmartTrashPurgeSelected" xml:space="preserve">
+    <value>Supprimer définitivement la sélection</value>
+  </data>
+  <data name="SmartTrashPurgeConfirm" xml:space="preserve">
+    <value>Supprimer définitivement {0} éléments ? Impossible d'annuler.</value>
+  </data>
+  <data name="SmartTrashAutoPurge" xml:space="preserve">
+    <value>Purge automatique</value>
+  </data>
+  <data name="SmartTrashMaxAge" xml:space="preserve">
+    <value>Supprimer les éléments plus vieux que (jours, 0 = jamais)</value>
+  </data>
+  <data name="SmartTrashMaxSize" xml:space="preserve">
+    <value>Garder la corbeille sous (Go, 0 = sans limite)</value>
+  </data>
+  <data name="SmartTrashPurgeNow" xml:space="preserve">
+    <value>Appliquer maintenant</value>
+  </data>
+  <data name="SmartTrashDone" xml:space="preserve">
+    <value>{0} éléments traités</value>
+  </data>
+  <data name="WorkspacesDescription" xml:space="preserve">
+    <value>Enregistrer les onglets ouverts comme espace de travail et les rouvrir plus tard</value>
+  </data>
+  <data name="SaveWorkspace" xml:space="preserve">
+    <value>Enregistrer les onglets comme espace de travail</value>
+  </data>
+  <data name="SaveWorkspaceDescription" xml:space="preserve">
+    <value>Enregistrer les onglets ouverts sous un nom</value>
+  </data>
+  <data name="WorkspaceName" xml:space="preserve">
+    <value>Nom de l'espace de travail</value>
+  </data>
+  <data name="WorkspaceTabs" xml:space="preserve">
+    <value>{0} onglets, enregistré le {1}</value>
+  </data>
+  <data name="ManageWorkspaces" xml:space="preserve">
+    <value>Gérer les espaces de travail</value>
+  </data>
+  <data name="VerifyIntegrity" xml:space="preserve">
+    <value>Vérifier l'intégrité</value>
+  </data>
+  <data name="VerifyIntegrityDescription" xml:space="preserve">
+    <value>Enregistrer les empreintes SHA-256 d'un dossier et retrouver plus tard les fichiers modifiés ou corrompus</value>
+  </data>
+  <data name="SortDownloads" xml:space="preserve">
+    <value>Trier les téléchargements</value>
+  </data>
+  <data name="SortDownloadsDescription" xml:space="preserve">
+    <value>Trier un dossier par type, date ou source, avec un aperçu avant de déplacer</value>
+  </data>
+  <data name="WatchFolder" xml:space="preserve">
+    <value>Surveiller le dossier</value>
+  </data>
+  <data name="WatchFolderDescription" xml:space="preserve">
+    <value>Être alerté quand des fichiers apparaissent, changent ou grossissent anormalement dans un dossier</value>
+  </data>
+  <data name="FixPathIssues" xml:space="preserve">
+    <value>Chemins longs et noms invalides</value>
+  </data>
+  <data name="FixPathIssuesDescription" xml:space="preserve">
+    <value>Trouver les chemins trop longs et les noms refusés par Windows ou le cloud, et les corriger</value>
+  </data>
+  <data name="ShareLinksDescription" xml:space="preserve">
+    <value>Gérer les liens de téléchargement temporaires du réseau local</value>
+  </data>
+  <data name="CreateShareLink" xml:space="preserve">
+    <value>Créer un lien de partage</value>
+  </data>
+  <data name="CreateShareLinkDescription" xml:space="preserve">
+    <value>Créer un lien de téléchargement temporaire pour les postes du réseau local</value>
+  </data>
+  <data name="CleanMetadata" xml:space="preserve">
+    <value>Supprimer les métadonnées</value>
+  </data>
+  <data name="CleanMetadataDescription" xml:space="preserve">
+    <value>Supprimer position GPS, appareil, auteur et autres informations cachées des photos et documents</value>
+  </data>
+  <data name="ExtractTextOcr" xml:space="preserve">
+    <value>Extraire le texte (OCR)</value>
+  </data>
+  <data name="ExtractTextOcrDescription" xml:space="preserve">
+    <value>Lire le texte d'une image ou d'un PDF scanné et le rendre cherchable</value>
+  </data>
+  <data name="ShowOwnership" xml:space="preserve">
+    <value>Propriétaire et permissions</value>
+  </data>
+  <data name="ShowOwnershipDescription" xml:space="preserve">
+    <value>Afficher le propriétaire et les permissions, ou reprendre la propriété</value>
+  </data>
+  <data name="ShowFolderSize" xml:space="preserve">
+    <value>Calculer la taille du dossier</value>
+  </data>
+  <data name="ShowFolderSizeDescription" xml:space="preserve">
+    <value>Calculer la taille des dossiers sélectionnés, avec leurs plus gros sous-dossiers</value>
+  </data>
+  <data name="NewDatedFolder" xml:space="preserve">
+    <value>Nouveau dossier daté</value>
+  </data>
+  <data name="NewDatedFolderDescription" xml:space="preserve">
+    <value>Créer un dossier nommé avec la date du jour</value>
+  </data>
+  <data name="CompressIntoTar" xml:space="preserve">
+    <value>Compresser en .tar</value>
+  </data>
+  <data name="CompressIntoTarDescription" xml:space="preserve">
+    <value>Mettre la sélection dans une archive tar</value>
+  </data>
+  <data name="FavoritesDescription" xml:space="preserve">
+    <value>Ouvrir un dossier épinglé</value>
+  </data>
+  <data name="IntegrityNoManifest" xml:space="preserve">
+    <value>Aucune empreinte enregistrée pour ce dossier. Enregistrez-les maintenant, puis vérifiez le dossier plus tard.</value>
+  </data>
+  <data name="IntegrityManifestInfo" xml:space="preserve">
+    <value>{0} empreintes enregistrées le {1}</value>
+  </data>
+  <data name="IntegrityIntact" xml:space="preserve">
+    <value>{0} fichiers vérifiés, aucun changement</value>
+  </data>
+  <data name="IntegrityDifferences" xml:space="preserve">
+    <value>{0} fichiers vérifiés : {1} modifiés, {2} corrompus, {3} manquants, {4} ajoutés</value>
+  </data>
+  <data name="IntegrityCorrupted" xml:space="preserve">
+    <value>Corrompu : contenu changé sans changement de date ni de taille</value>
+  </data>
+  <data name="IntegrityModified" xml:space="preserve">
+    <value>Modifié</value>
+  </data>
+  <data name="IntegrityMissing" xml:space="preserve">
+    <value>Manquant</value>
+  </data>
+  <data name="IntegrityAdded" xml:space="preserve">
+    <value>Ajouté</value>
+  </data>
+  <data name="IntegrityCreate" xml:space="preserve">
+    <value>Enregistrer les empreintes</value>
+  </data>
+  <data name="SortDownloadsMode" xml:space="preserve">
+    <value>Trier par</value>
+  </data>
+  <data name="SortByType" xml:space="preserve">
+    <value>Type (Images, Documents...)</value>
+  </data>
+  <data name="SortByTypeThenMonth" xml:space="preserve">
+    <value>Type, puis mois</value>
+  </data>
+  <data name="SortByMonth" xml:space="preserve">
+    <value>Mois</value>
+  </data>
+  <data name="SortBySource" xml:space="preserve">
+    <value>Site d'origine</value>
+  </data>
+  <data name="SortOlderThan" xml:space="preserve">
+    <value>Seulement les fichiers de plus de (jours)</value>
+  </data>
+  <data name="SortPreview" xml:space="preserve">
+    <value>Aperçu</value>
+  </data>
+  <data name="SortApply" xml:space="preserve">
+    <value>Déplacer les fichiers</value>
+  </data>
+  <data name="SortPreviewCount" xml:space="preserve">
+    <value>{0} fichiers seront déplacés</value>
+  </data>
+  <data name="SortDone" xml:space="preserve">
+    <value>{0} fichiers déplacés, {1} erreurs</value>
+  </data>
+  <data name="ChooseFolder" xml:space="preserve">
+    <value>Choisir le dossier</value>
+  </data>
+  <data name="PathIssuePathTooLong" xml:space="preserve">
+    <value>Chemin trop long</value>
+  </data>
+  <data name="PathIssueNameTooLong" xml:space="preserve">
+    <value>Nom trop long</value>
+  </data>
+  <data name="PathIssueReservedName" xml:space="preserve">
+    <value>Nom réservé par Windows</value>
+  </data>
+  <data name="PathIssueTrailingDotOrSpace" xml:space="preserve">
+    <value>Finit par un point ou un espace</value>
+  </data>
+  <data name="PathIssueLeadingSpace" xml:space="preserve">
+    <value>Commence par un espace</value>
+  </data>
+  <data name="PathIssueInvalidCharacter" xml:space="preserve">
+    <value>Caractère invalide</value>
+  </data>
+  <data name="PathIssueCloudUnsupported" xml:space="preserve">
+    <value>Refusé par OneDrive ou SharePoint</value>
+  </data>
+  <data name="PathIssueCheckCloud" xml:space="preserve">
+    <value>Vérifier aussi les règles du cloud (OneDrive, SharePoint)</value>
+  </data>
+  <data name="PathIssueNoFix" xml:space="preserve">
+    <value>pas de correction automatique</value>
+  </data>
+  <data name="PathIssueRenameTo" xml:space="preserve">
+    <value>renommer en {0}</value>
+  </data>
+  <data name="PathIssueCount" xml:space="preserve">
+    <value>{0} problèmes trouvés</value>
+  </data>
+  <data name="PathIssueFix" xml:space="preserve">
+    <value>Renommer la sélection</value>
+  </data>
+  <data name="PathIssueFixConfirm" xml:space="preserve">
+    <value>Renommer {0} éléments ?</value>
+  </data>
+  <data name="PathIssueFixed" xml:space="preserve">
+    <value>{0} renommés, {1} erreurs</value>
+  </data>
+  <data name="PathIssueScan" xml:space="preserve">
+    <value>Analyser à nouveau</value>
+  </data>
+  <data name="WatchMoreAlerts" xml:space="preserve">
+    <value>(et {0} autres)</value>
+  </data>
+  <data name="WatchCreated" xml:space="preserve">
+    <value>Nouveau fichier</value>
+  </data>
+  <data name="WatchChanged" xml:space="preserve">
+    <value>Modifié</value>
+  </data>
+  <data name="WatchDeleted" xml:space="preserve">
+    <value>Supprimé</value>
+  </data>
+  <data name="WatchRenamed" xml:space="preserve">
+    <value>Renommé</value>
+  </data>
+  <data name="WatchGrew" xml:space="preserve">
+    <value>A grossi anormalement</value>
+  </data>
+  <data name="WatchFolderTooBig" xml:space="preserve">
+    <value>Dossier au-dessus de sa limite de taille</value>
+  </data>
+  <data name="WatchNoFolder" xml:space="preserve">
+    <value>Aucun dossier choisi</value>
+  </data>
+  <data name="WatchSubfolders" xml:space="preserve">
+    <value>Inclure les sous-dossiers</value>
+  </data>
+  <data name="WatchPatterns" xml:space="preserve">
+    <value>Seulement ces fichiers (facultatif)</value>
+  </data>
+  <data name="WatchGrowthMB" xml:space="preserve">
+    <value>Alerte si un fichier grossit de (Mo, 0 = non)</value>
+  </data>
+  <data name="WatchMaxFolderGB" xml:space="preserve">
+    <value>Alerte si le dossier dépasse (Go, 0 = non)</value>
+  </data>
+  <data name="WatchAdd" xml:space="preserve">
+    <value>Surveiller ce dossier</value>
+  </data>
+  <data name="WatchAlerts" xml:space="preserve">
+    <value>Dernières alertes</value>
+  </data>
+  <data name="WatchClearAlerts" xml:space="preserve">
+    <value>Effacer</value>
+  </data>
+  <data name="ShareLinkOneHour" xml:space="preserve">
+    <value>1 heure</value>
+  </data>
+  <data name="ShareLinkOneDay" xml:space="preserve">
+    <value>1 jour</value>
+  </data>
+  <data name="ShareLinkOneWeek" xml:space="preserve">
+    <value>1 semaine</value>
+  </data>
+  <data name="ShareLinkOneMonth" xml:space="preserve">
+    <value>30 jours</value>
+  </data>
+  <data name="ShareLinkLifetime" xml:space="preserve">
+    <value>Expire après</value>
+  </data>
+  <data name="ShareLinkPassword" xml:space="preserve">
+    <value>Mot de passe (facultatif)</value>
+  </data>
+  <data name="ShareLinkMaxDownloads" xml:space="preserve">
+    <value>Nombre maximal de téléchargements (0 = sans limite)</value>
+  </data>
+  <data name="ShareLinkLanOnly" xml:space="preserve">
+    <value>Le lien ne marche que sur le réseau local, tant que NEXUS est ouvert.</value>
+  </data>
+  <data name="ShareLinkCopied" xml:space="preserve">
+    <value>Le lien est copié dans le presse-papiers.</value>
+  </data>
+  <data name="CopyLink" xml:space="preserve">
+    <value>Copier le lien</value>
+  </data>
+  <data name="ShareLinkRemoveExpired" xml:space="preserve">
+    <value>Supprimer les liens expirés</value>
+  </data>
+  <data name="ConvertDone" xml:space="preserve">
+    <value>{0} fichiers créés, {1} erreurs</value>
+  </data>
+  <data name="MetadataInCopy" xml:space="preserve">
+    <value>Garder l'original et créer une copie nettoyée</value>
+  </data>
+  <data name="MetadataInPlace" xml:space="preserve">
+    <value>Nettoyer les fichiers eux-mêmes</value>
+  </data>
+  <data name="MetadataDone" xml:space="preserve">
+    <value>{0} fichiers nettoyés, {1} erreurs</value>
+  </data>
+  <data name="MetadataNone" xml:space="preserve">
+    <value>rien trouvé</value>
+  </data>
+  <data name="MetadataGps" xml:space="preserve">
+    <value>position GPS</value>
+  </data>
+  <data name="MetadataCamera" xml:space="preserve">
+    <value>appareil photo</value>
+  </data>
+  <data name="MetadataDate" xml:space="preserve">
+    <value>dates</value>
+  </data>
+  <data name="MetadataAuthor" xml:space="preserve">
+    <value>auteur</value>
+  </data>
+  <data name="MetadataComment" xml:space="preserve">
+    <value>commentaires</value>
+  </data>
+  <data name="MetadataSoftware" xml:space="preserve">
+    <value>logiciel</value>
+  </data>
+  <data name="MetadataOther" xml:space="preserve">
+    <value>autres informations</value>
+  </data>
+  <data name="OcrReading" xml:space="preserve">
+    <value>Lecture du texte...</value>
+  </data>
+  <data name="OcrUnavailable" xml:space="preserve">
+    <value>Aucune langue OCR Windows n'est installée. Ajoutez-en une dans les paramètres Windows, Heure et langue.</value>
+  </data>
+  <data name="OcrNoText" xml:space="preserve">
+    <value>Aucun texte trouvé</value>
+  </data>
+  <data name="OcrDone" xml:space="preserve">
+    <value>Texte lu. Il est maintenant trouvé par la recherche dans le contenu.</value>
+  </data>
+  <data name="OwnershipOwner" xml:space="preserve">
+    <value>Propriétaire : {0}</value>
+  </data>
+  <data name="OwnershipInherited" xml:space="preserve">
+    <value>hérité</value>
+  </data>
+  <data name="OwnershipTakeHint" xml:space="preserve">
+    <value>Reprendre la propriété vous rend propriétaire avec contrôle total (et du contenu pour un dossier). Windows demande les droits administrateur.</value>
+  </data>
+  <data name="OwnershipTake" xml:space="preserve">
+    <value>Reprendre la propriété</value>
+  </data>
+  <data name="FolderSizeCalculating" xml:space="preserve">
+    <value>Calcul en cours...</value>
+  </data>
+  <data name="FolderSizeResult" xml:space="preserve">
+    <value>{0} dans {1} fichiers</value>
+  </data>
 </root>
