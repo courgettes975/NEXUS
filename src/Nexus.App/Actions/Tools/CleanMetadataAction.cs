@@ -22,7 +22,7 @@ namespace Files.App.Actions
 			=> new(baseGlyph: "\uE8D7");
 
 		public bool IsExecutable
-			=> ToolContext.Page.HasSelection && ToolContext.Page.SelectedItems.Any(item => MetadataCleaner.CanClean(item.ItemPath));
+			=> ToolContext.Page.HasSelection && ToolContext.Page.SelectedItems.Any(item => MetadataCleaner.CanClean(item.ItemPath ?? string.Empty));
 
 		public CleanMetadataAction()
 		{

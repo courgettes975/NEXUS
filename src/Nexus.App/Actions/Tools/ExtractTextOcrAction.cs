@@ -22,7 +22,7 @@ namespace Files.App.Actions
 			=> new(baseGlyph: "\uE8C1");
 
 		public bool IsExecutable
-			=> ToolContext.Page.HasSelection && ToolContext.Page.SelectedItems.Count == 1 && OcrService.CanRead(ToolContext.Page.SelectedItems[0].ItemPath);
+			=> ToolContext.Page.HasSelection && ToolContext.Page.SelectedItems.Count == 1 && OcrService.CanRead(ToolContext.Page.SelectedItems[0].ItemPath ?? string.Empty);
 
 		public ExtractTextOcrAction()
 		{

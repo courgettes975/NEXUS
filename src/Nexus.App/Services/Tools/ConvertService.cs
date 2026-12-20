@@ -4,6 +4,7 @@
 using Microsoft.Extensions.Logging;
 using Nexus.Automation.Convert;
 using Nexus.Operations.Images;
+using System.IO;
 using Windows.Data.Pdf;
 using Windows.Graphics.Imaging;
 using Windows.Media.MediaProperties;

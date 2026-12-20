@@ -4,6 +4,7 @@
 using Nexus.Search.Index;
 using Nexus.Search.Ocr;
 using System.Text;
+using System.IO;
 using Windows.Data.Pdf;
 using Windows.Graphics.Imaging;
 using Windows.Media.Ocr;
