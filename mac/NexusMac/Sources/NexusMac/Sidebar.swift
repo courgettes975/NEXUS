@@ -61,8 +61,8 @@ struct SidebarView: View {
             return !folders.isEmpty
         }
         .onAppear(perform: refresh)
-        .onReceive(NotificationCenter.default.publisher(for: NSWorkspace.didMountNotification, object: NSWorkspace.shared)) { _ in refresh() }
-        .onReceive(NotificationCenter.default.publisher(for: NSWorkspace.didUnmountNotification, object: NSWorkspace.shared)) { _ in refresh() }
+        .onReceive(NSWorkspace.shared.notificationCenter.publisher(for: NSWorkspace.didMountNotification)) { _ in refresh() }
+        .onReceive(NSWorkspace.shared.notificationCenter.publisher(for: NSWorkspace.didUnmountNotification)) { _ in refresh() }
         .onReceive(NotificationCenter.default.publisher(for: .pinFolder)) { note in
             if let url = note.object as? URL, !pinned.contains(url) { setPinned(pinned + [url]) }
         }
